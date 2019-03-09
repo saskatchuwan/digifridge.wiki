@@ -1,1 +1,12 @@
-Welcome to the digifridge wiki!
+Welcome to the wiki page of Digifridge!
+
+# Digifridge Design Documents
+
+[Live Demo](https://github.com/saskatchuwan/digifridge)
+
+* [MVP List](https://github.com/saskatchuwan/digifridge/wiki/MVP-List)
+* [Database Schema]()
+* [Sample State](https://github.com/saskatchuwan/digifridge/wiki/Sample-State)
+* [Frontend Routes & Components](https://github.com/saskatchuwan/digifridge/wiki/Frontend-Routes-&-Components)
+* [Backend Routes]()
+
