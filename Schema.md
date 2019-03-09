@@ -1,28 +1,3 @@
-## Users
-| **column name**   | **data type** | **details**      |
-|-------------------|---------------|------------------|
-| `id`              | integer       | primary key      |
-| `user name`       | string        | not null         |
-| `email`           | string        | not null, unique |
-| `password_digest` | string        | not null, unique |
-| `session_token`   | string        | not null, unique |
-
-## Food Table
-| **column name**   | **data type** | **details** |
-|-------------------|---------------|-------------|
-| `id`              | integer       | primary key |
-| `user_id`         | integer       | not null    |
-| `name`            | string        | not null    |
-| `expiration date` | integer       | optional    |
-
-## User Recipes
-| **column name** | **data type** | **details** |
-|-----------------|---------------|-------------|
-| `id`            | integer       | primary key |
-| `title`         | string        | not null    |
-| `imgUrl`        | string        | optional    |
-| `linkUrl`       | string        | not null    |
-
 ## User Schema
 ```javascript 
 const UserSchema = new Schema({
@@ -91,3 +66,28 @@ const recipeSchema = new Schema({
   }
 });
 ```
+
+## Users
+| **column name**   | **data type** | **details**      |
+|-------------------|---------------|------------------|
+| `id`              | integer       | primary key      |
+| `user name`       | string        | not null         |
+| `email`           | string        | not null, unique |
+| `password_digest` | string        | not null, unique |
+| `session_token`   | string        | not null, unique |
+
+## Food Table
+| **column name**   | **data type** | **details** |
+|-------------------|---------------|-------------|
+| `id`              | integer       | primary key |
+| `user_id`         | integer       | not null    |
+| `name`            | string        | not null    |
+| `expiration date` | integer       | optional    |
+
+## User Recipes
+| **column name** | **data type** | **details** |
+|-----------------|---------------|-------------|
+| `id`            | integer       | primary key |
+| `title`         | string        | not null    |
+| `imgUrl`        | string        | optional    |
+| `linkUrl`       | string        | not null    |
