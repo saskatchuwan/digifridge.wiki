@@ -2,12 +2,6 @@
 
 {
   entities: {
-      users: {
-          id: 1,
-          name: "Mak",
-          email: "mak@appacademy.com",
-      },
-
       foods: {
         1: {
           name: "apple",
@@ -66,7 +60,12 @@
     },
 
     session: { 
-      currentUserId: 1 
+      isAuthenticated: true,
+      user: {
+        id: 1,
+        name: Mak,
+        email: mak@appacademy.com
+      }
     }
   }
 }
