@@ -36,4 +36,8 @@ Described below will be the routes & components associated with splash & fronten
         + `UserFridgeAddFoods` (takes in user input for new food items)
 
 + `/saved` (optional: will host index page for user saved recipes)
+  + `SavedContainer`
+    + `SavedRecipesContainer`
+      + `SavedRecipesIndex`
+        + `SavedRecipesIndexItem`
 ---
