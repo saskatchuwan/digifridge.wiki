@@ -2,7 +2,7 @@ Welcome to the wiki page of Digifridge!
 
 # Digifridge Design Documents
 
-[Live Demo]()
+[Live Demo](https://digifridge.herokuapp.com/#/)
 
 * [MVP List](https://github.com/saskatchuwan/digifridge/wiki/MVP-List)
 * [Database Schema](https://github.com/saskatchuwan/digifridge/wiki/Schema)
